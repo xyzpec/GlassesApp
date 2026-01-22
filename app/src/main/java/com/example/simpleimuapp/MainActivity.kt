@@ -1117,7 +1117,8 @@ class MainActivity : ComponentActivity() {
                 .statusBarsPadding()
                 .padding(8.dp)
         ) {
-            // IMU数据显示
+            // IMU数据显示 (已隐藏)
+            /*
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 elevation = 4.dp
@@ -1167,6 +1168,7 @@ class MainActivity : ComponentActivity() {
                 }
                 }
             }
+            */
 
             // 减少垂直间距，让组件占用更多空间
             Spacer(modifier = Modifier.height(4.dp))

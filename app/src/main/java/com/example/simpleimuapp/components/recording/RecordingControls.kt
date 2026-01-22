@@ -18,7 +18,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.simpleimuapp.components.imu.ImuData
-import com.example.simpleimuapp.components.imu.ImuDataDisplay
 import com.example.simpleimuapp.ui.theme.Blue600
 import com.example.simpleimuapp.ui.theme.Gray200
 import com.example.simpleimuapp.ui.theme.Red600
@@ -38,13 +37,13 @@ fun RecordingControls(
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        // Left side: Real-time IMU data display
-        ImuDataDisplay(
-            imuData = imuData,
-            modifier = Modifier
-                .weight(1f)
-                .padding(end = 8.dp)
-        )
+        // Left side: Real-time IMU data display (hidden)
+        // ImuDataDisplay(
+        //     imuData = imuData,
+        //     modifier = Modifier
+        //         .weight(1f)
+        //         .padding(end = 8.dp)
+        // )
 
         // Right side: Recording button
         Button(
